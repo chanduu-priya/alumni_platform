@@ -1,2 +1,3 @@
 # alumni_platform
-A web and platform for alumni networking, donations, and job opportunities.
+A data-driven alumni engagement platform built using Django, PostgreSQL, and Machine Learning, designed to connect alumni, students, and administrators through job postings, event management, recommendations, and chatbot support.
+
